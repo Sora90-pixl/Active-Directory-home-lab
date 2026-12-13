@@ -115,7 +115,7 @@ Under RRAS > IPv4 > NAT, the `INTER-NET` interface shows 23 active mappings with
 
 ### Step 7: Client-1 joined to the domain
 
-![Windows 11 Pro System Properties showing Client-1 joined to Soradomain.com](screenshots/S-9.webp)
+![Windows 11 Pro System Properties showing Client-1 joined to Soradomain.com](screenshots/S-7.png)
 
 System Properties on the Windows 11 Pro client shows the full computer name `Client-1.Soradomain.com` and domain `Soradomain.com`. A successful join confirms DNS (SRV record discovery), DHCP, and AD DS are all working.
 
@@ -127,7 +127,7 @@ System Properties on the Windows 11 Pro client shows the full computer name `Cli
 
 ### Step 9: Client-1 external DNS resolution through the DC
 
-![Client-1 nslookup google.com via 172.16.0.1](screenshots/S-7.webp)
+![Client-1 nslookup google.com via 172.16.0.1](screenshots/S-9.png)
 
 `nslookup google.com 172.16.0.1` returns both IPv4 and IPv6 addresses, showing the DC's DNS service forwards external queries to upstream resolvers. The initial timeout line is the reverse (PTR) lookup of the DNS server's own name, which fails because no reverse lookup zone exists yet. It does not affect forward resolution.
 
