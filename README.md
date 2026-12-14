@@ -79,7 +79,7 @@ This lab simulates a small enterprise network with a single domain controller pr
 
 ### Step 1: DC-1 Adapter 1 attached to NAT
 
-![DC1 Adapter 1 set to NAT](screenshots/S1.png)
+![DC1 Adapter 1 set to NAT](screenshots/S-1.png)
 
 Adapter 1 on DC-1 is attached to VirtualBox NAT, giving the domain controller outbound internet access (10.0.2.0/24, gateway 10.0.2.2). This is the upstream "WAN" side that RRAS later shares with the internal network.
 
